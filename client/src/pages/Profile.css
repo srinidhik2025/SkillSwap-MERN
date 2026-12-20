@@ -1,0 +1,257 @@
+
+.profile-page {
+  min-height: 100vh;
+  padding: 35px 6%;
+  background: #f7f8fc;
+  color: #20243a;
+}
+
+.profile-header {
+  margin-bottom: 28px;
+}
+
+.profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 20px;
+  color: #6654d9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.profile-header h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.profile-header p {
+  color: #777b91;
+  margin: 0;
+}
+
+.profile-user-card,
+.profile-rating-card,
+.profile-reviews-section {
+  background: white;
+  border: 1px solid #e9eaf2;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 18px rgba(30, 35, 70, 0.04);
+}
+
+.profile-user-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #eeeaff;
+  color: #6654d9;
+  display: grid;
+  place-items: center;
+}
+
+.profile-user-card h2 {
+  margin: 0 0 7px;
+}
+
+.profile-user-card p {
+  color: #777b91;
+  margin: 0 0 8px;
+}
+
+.profile-user-card span {
+  color: #6654d9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.profile-rating-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-rating-card span {
+  color: #777b91;
+}
+
+.profile-rating-card h2 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.profile-stars,
+.profile-review-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.profile-review-total {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-review-total strong {
+  font-size: 35px;
+  color: #6654d9;
+}
+
+.profile-reviews-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.profile-reviews-heading h2 {
+  margin: 0 0 7px;
+}
+
+.profile-reviews-heading p {
+  margin: 0;
+  color: #777b91;
+}
+
+.profile-reviews-heading button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  background: #eeeaff;
+  color: #6654d9;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-review-list {
+  display: grid;
+  gap: 15px;
+}
+
+.profile-review-item {
+  padding: 20px;
+  border: 1px solid #ececf3;
+  border-radius: 12px;
+  background: #fcfcff;
+}
+
+.profile-review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-review-top h3 {
+  margin: 0 0 6px;
+}
+
+.profile-review-top span {
+  font-size: 13px;
+  color: #888ba0;
+}
+
+.profile-review-item > p {
+  color: #55596e;
+  line-height: 1.6;
+  margin: 16px 0 10px;
+}
+
+.profile-review-exchange {
+  font-size: 13px;
+  color: #6654d9;
+  font-weight: 600;
+}
+
+.profile-empty {
+  text-align: center;
+  padding: 30px 10px;
+  color: #777b91;
+}
+
+.profile-error {
+  color: #d14343;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .profile-page {
+    padding: 25px 5%;
+  }
+
+  .profile-rating-card,
+  .profile-reviews-heading,
+  .profile-review-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .profile-user-card {
+    align-items: flex-start;
+  }
+}
+
+/* Edit Profile Button */
+
+.profile-user-card {
+  position: relative;
+}
+
+.profile-edit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 9px;
+  background: #6654d9;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.profile-edit-button:hover {
+  background: #5140bd;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .profile-user-card {
+    flex-wrap: wrap;
+  }
+
+  .profile-edit-button {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+.profile-avatar {
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.profile-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
