@@ -1,15 +1,22 @@
 
 :root {
   font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 16px;
   color: #18213a;
   background: #ffffff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
 }
 
 html,
@@ -24,6 +31,8 @@ body {
 body {
   display: block;
   min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 #root {
@@ -33,4 +42,40 @@ body {
   margin: 0;
   padding: 0;
   text-align: left;
+}
+
+/* Consistent readable text */
+p,
+li,
+label,
+input,
+textarea,
+select {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Form controls */
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* Better heading readability */
+h1 {
+  line-height: 1.2;
+}
+
+h2,
+h3,
+h4 {
+  line-height: 1.3;
 }

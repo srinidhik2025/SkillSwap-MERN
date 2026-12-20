@@ -17,7 +17,7 @@
 
 .notifications-eyebrow {
   color: #7862d8;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 1.6px;
 }
@@ -31,7 +31,7 @@
 .notifications-header p {
   margin: 0;
   color: #858397;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .notification-refresh,
@@ -45,7 +45,7 @@
   border-radius: 9px;
   background: #fff;
   color: #6252b5;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 650;
   cursor: pointer;
   transition: 0.2s ease;
@@ -88,7 +88,7 @@
 .notification-summary small {
   display: block;
   color: #858397;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .notification-summary strong {
@@ -122,7 +122,7 @@
 .notifications-panel-header p {
   margin: 0;
   color: #9290a1;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .notification-list {
@@ -209,14 +209,14 @@
   border-radius: 20px;
   background: #eee9ff;
   color: #7156cf;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 750;
 }
 
 .notification-content > p {
   margin: 8px 0 12px;
   color: #777589;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
@@ -227,7 +227,7 @@
   flex-wrap: wrap;
   gap: 15px;
   color: #9997a7;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .notification-meta span {
@@ -281,7 +281,7 @@
 .notification-empty p {
   margin: 0;
   color: #9290a1;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .notification-error {
@@ -291,7 +291,7 @@
   border-radius: 8px;
   background: #fff3f3;
   color: #c34b4b;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 @media (max-width: 700px) {
@@ -346,7 +346,7 @@
 .notification-exchange-details h4 {
   margin: 0 0 14px;
   color: #383252;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 750;
 }
 
@@ -363,12 +363,12 @@
 .exchange-message span,
 .exchange-status span {
   color: #858397;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .exchange-skill-row strong {
   color: #6752c2;
-  font-size: 13px;
+  font-size: 15px;
   text-align: right;
 }
 
@@ -380,7 +380,7 @@
 .exchange-message p {
   margin: 7px 0 0;
   color: #555168;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -393,7 +393,7 @@
 }
 
 .exchange-status strong {
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 0.5px;
 }
 
@@ -429,7 +429,7 @@
   border: none;
   border-radius: 8px;
   color: #fff;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
   transition: 0.2s ease;

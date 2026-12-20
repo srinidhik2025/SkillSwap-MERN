@@ -19,7 +19,7 @@
   color: #6654d9;
   cursor: pointer;
   margin-bottom: 18px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -127,12 +127,12 @@
 }
 
 .chat-list-details strong {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .chat-list-details span {
   color: #85899b;
-  font-size: 12px;
+  font-size: 15px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -147,7 +147,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .chat-conversation {
@@ -174,7 +174,7 @@
 .chat-conversation-header p {
   margin: 0;
   color: #85899b;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .chat-messages {
@@ -221,14 +221,14 @@
 
 .chat-message-bubble p {
   margin: 0 0 7px;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5;
 }
 
 .chat-message-bubble span {
   display: block;
   text-align: right;
-  font-size: 10px;
+  font-size: 13px;
   opacity: 0.7;
 }
 
@@ -247,7 +247,7 @@
   border-radius: 12px;
   padding: 13px 15px;
   outline: none;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .chat-compose input:focus {
@@ -291,7 +291,7 @@
 }
 
 .chat-empty small {
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .chat-welcome {

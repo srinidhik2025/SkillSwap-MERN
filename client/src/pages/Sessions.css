@@ -18,7 +18,7 @@
 .sessions-eyebrow,
 .session-section-heading > div > span {
   color: #7c3aed;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -57,7 +57,7 @@
   padding: 14px 18px;
   border-radius: 10px;
   margin-bottom: 20px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -97,7 +97,7 @@
 
 .session-stat-card span {
   color: #64748b;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
 }
 
@@ -159,7 +159,7 @@
 
 .session-form-group label {
   color: #334155;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -174,7 +174,7 @@
   background: #fff;
   color: #1e293b;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 16px;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 
@@ -240,7 +240,7 @@
 
 .session-no-exchange p {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .session-card-grid {
@@ -283,7 +283,7 @@
 .session-status {
   padding: 6px 11px;
   border-radius: 20px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -321,7 +321,7 @@
 
 .session-partner {
   color: #7c3aed;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   margin-bottom: 17px;
 }
@@ -332,7 +332,7 @@
   gap: 10px;
   margin: 12px 0;
   color: #64748b;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .session-card-detail svg {
@@ -346,7 +346,7 @@
   border-radius: 9px;
   background: #f8fafc;
   color: #64748b;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -356,7 +356,7 @@
   gap: 8px;
   margin: 8px 0 15px;
   color: #7c3aed;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -380,7 +380,7 @@
   padding: 10px 13px;
   border: none;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
 }

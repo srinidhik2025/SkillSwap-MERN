@@ -15,7 +15,7 @@
   margin-bottom: 25px;
   color: #6654d9;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -37,7 +37,7 @@
 
 .exchange-eyebrow {
   color: #7668c9;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 1.3px;
 }
@@ -52,7 +52,7 @@
 .exchange-toolbar p {
   margin: 0;
   color: #85899b;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .exchange-stats {
@@ -104,7 +104,7 @@
 .exchange-stat-card span {
   display: block;
   color: #85899b;
-  font-size: 12px;
+  font-size: 15px;
   margin-bottom: 5px;
 }
 
@@ -168,7 +168,7 @@
   border-radius: 9px;
   background: transparent;
   color: #777c90;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -237,13 +237,13 @@
 
 .exchange-person span {
   color: #8b8fa0;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .exchange-status {
   padding: 7px 12px;
   border-radius: 30px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: capitalize;
 }
@@ -287,7 +287,7 @@
   display: block;
   margin-bottom: 7px;
   color: #8984a6;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 750;
   letter-spacing: 0.8px;
 }
@@ -314,7 +314,7 @@
 .exchange-message p {
   margin: 0;
   color: #62667b;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -325,7 +325,7 @@
 
 .exchange-card-footer > span {
   color: #9296a6;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .exchange-actions {
@@ -342,7 +342,7 @@
   padding: 10px 14px;
   border: none;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 650;
   cursor: pointer;
   text-decoration: none;
@@ -382,7 +382,7 @@
 .exchange-loading p,
 .exchange-empty p {
   color: #85899b;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
 }
 
@@ -419,7 +419,7 @@
   border-radius: 9px;
   background: #fff0f0;
   color: #c44750;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .exchange-spinner {
@@ -526,7 +526,7 @@
   border-radius: 9px;
   background: #eeeaff;
   color: #6854d5;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -540,7 +540,7 @@
   align-items: center;
   gap: 9px;
   color: #27945a;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 650;
 }
 
@@ -556,7 +556,7 @@
 .exchange-review-form > p {
   margin: 0 0 15px;
   color: #85899b;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .exchange-rating-select {
@@ -587,7 +587,7 @@
 .exchange-rating-select span {
   margin-left: 9px;
   color: #6854d5;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -595,7 +595,7 @@
   display: block;
   margin-bottom: 8px;
   color: #51556b;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 650;
 }
 
@@ -609,7 +609,7 @@
   background: #fff;
   color: #33364c;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 15px;
   resize: vertical;
 }
 
@@ -622,7 +622,7 @@
   display: block;
   margin-top: 6px;
   color: #9296a6;
-  font-size: 11px;
+  font-size: 14px;
   text-align: right;
 }
 
@@ -637,7 +637,7 @@
   padding: 10px 16px;
   border: none;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 650;
   cursor: pointer;
 }
@@ -666,7 +666,7 @@
   border-radius: 9px;
   background: #e8f7ee;
   color: #27945a;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .exchange-review-message button {

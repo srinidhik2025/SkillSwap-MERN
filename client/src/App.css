@@ -99,7 +99,7 @@ button {
 
 .navbar-brand small {
   display: block;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 2px;
   color: #8b8ca0;
   font-weight: 700;
@@ -117,7 +117,7 @@ button {
   align-items: center;
   gap: 8px;
   color: #606277;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   transition: color 0.2s ease;
 }
@@ -147,7 +147,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   transition: all 0.2s ease;
 }
@@ -238,7 +238,7 @@ button {
   border: none;
   background: transparent;
   color: #44445c;
-  font-size: 13px;
+  font-size: 15px;
   text-align: left;
   cursor: pointer;
 }
@@ -277,7 +277,7 @@ button {
   border-radius: 30px;
   background: #f0edff;
   color: #6652d3;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 1.2px;
   margin-bottom: 25px;
@@ -320,7 +320,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   transition: all 0.2s ease;
 }
@@ -363,14 +363,14 @@ button {
 }
 
 .hero-trust strong {
-  font-size: 13px;
+  font-size: 15px;
   color: #292a42;
 }
 
 .hero-trust span {
   margin-top: 4px;
   color: #898ba0;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 /* =========================================
@@ -429,7 +429,7 @@ button {
 .visual-center span {
   margin-top: 5px;
   color: #9392a6;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 2px;
   font-weight: 800;
 }
@@ -442,7 +442,7 @@ button {
 }
 
 .visual-heading span {
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 2px;
   color: #7664dc;
@@ -512,12 +512,12 @@ button {
 }
 
 .visual-card strong {
-  font-size: 12px;
+  font-size: 15px;
   color: #33334b;
 }
 
 .visual-card span {
-  font-size: 10px;
+  font-size: 13px;
   margin-top: 5px;
   color: #9393a5;
 }
@@ -538,7 +538,7 @@ button {
   border-radius: 30px;
   box-shadow: 0 8px 24px rgba(47, 39, 102, 0.12);
   color: #6652d3;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -589,12 +589,12 @@ button {
 }
 
 .benefit-item h3 {
-  font-size: 13px;
+  font-size: 15px;
   color: #30314a;
 }
 
 .benefit-item p {
-  font-size: 11px;
+  font-size: 14px;
   color: #898ba0;
   margin-top: 5px;
 }
@@ -623,7 +623,7 @@ button {
 .section-label {
   display: inline-block;
   color: #7461d9;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -644,7 +644,7 @@ button {
 .section-heading p {
   margin-top: 13px;
   color: #85879a;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -725,7 +725,7 @@ button {
   margin-top: 9px;
   min-height: 39px;
   color: #898b9f;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.7;
 }
 
@@ -735,7 +735,7 @@ button {
   align-items: center;
   gap: 7px;
   color: #6652d3;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -799,7 +799,7 @@ button {
 .step-card p {
   margin-top: 11px;
   color: #85879a;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
 }
 
@@ -834,7 +834,7 @@ button {
   max-width: 550px;
   margin: 15px auto 25px;
   color: #e8e3ff;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -879,7 +879,7 @@ button {
 .footer p {
   margin-top: 7px;
   color: #aaaabd;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .footer-right {
@@ -888,7 +888,7 @@ button {
 
 .footer-right span {
   color: #d1caff;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -1024,7 +1024,7 @@ button {
   .auth-buttons .register-btn {
     padding: 0 10px;
     min-height: 37px;
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .hero-section {
@@ -1037,7 +1037,7 @@ button {
   }
 
   .hero-description {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .hero-actions {
@@ -1083,7 +1083,7 @@ button {
   }
 
   .visual-heading h3 {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .note-top {

@@ -40,7 +40,7 @@
 
 .edit-profile-heading p {
   color: #777;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .avatar-upload-section {
@@ -85,7 +85,7 @@
   border-radius: 9px;
   background: #6654d9;
   color: white;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -108,7 +108,7 @@
 .edit-profile-card label:not(.avatar-choose-button) {
   margin: 15px 0 8px;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .edit-profile-card input:not([type="file"]),
@@ -140,7 +140,7 @@
 .edit-profile-count {
   text-align: right;
   color: #888;
-  font-size: 12px;
+  font-size: 15px;
   margin-top: 6px;
 }
 
@@ -171,12 +171,12 @@
 
 .edit-profile-error {
   color: #dc2626;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .edit-profile-success {
   color: #15803d;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .edit-profile-loading {
