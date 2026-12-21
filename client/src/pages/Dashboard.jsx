@@ -23,8 +23,11 @@ import "./Dashboard.css";
 
 function Dashboard() {
   const { user, logout } = useAuth();
-  const [profile, setProfile] = useState(user);
 
+  const [profile, setProfile] = useState(user);
+  const [exchangeCount, setExchangeCount] = useState(0);
+
+  // Fetch profile details
   useEffect(() => {
     const fetchProfile = async () => {
       try {
@@ -36,6 +39,25 @@ function Dashboard() {
     };
 
     fetchProfile();
+  }, []);
+
+  // Fetch total exchange count
+  useEffect(() => {
+    const fetchExchangeCount = async () => {
+      try {
+        const response = await api.get("/exchanges/my");
+        const exchangeData = response.data?.exchanges || [];
+
+        setExchangeCount(exchangeData.length);
+      } catch (error) {
+        console.error(
+          "Unable to load dashboard exchanges:",
+          error
+        );
+      }
+    };
+
+    fetchExchangeCount();
   }, []);
 
   const offeredSkills = Array.isArray(profile?.skillsOffered)
@@ -131,7 +153,10 @@ function Dashboard() {
             Settings
           </Link>
 
-          <button className="dashboard-logout" onClick={handleLogout}>
+          <button
+            className="dashboard-logout"
+            onClick={handleLogout}
+          >
             <LogOut size={19} />
             Logout
           </button>
@@ -194,6 +219,7 @@ function Dashboard() {
           </div>
         </section>
 
+        {/* DASHBOARD STATISTICS */}
         <section className="dashboard-stats">
           <div className="stat-card">
             <div className="stat-icon purple-stat">
@@ -218,7 +244,7 @@ function Dashboard() {
               <ArrowLeftRight size={22} />
             </div>
             <span>Exchanges</span>
-            <strong>0</strong>
+            <strong>{exchangeCount}</strong>
             <small>Your exchange activity</small>
           </div>
 
@@ -232,7 +258,9 @@ function Dashboard() {
           </div>
         </section>
 
+        {/* SKILLS SECTION */}
         <section className="dashboard-content-grid">
+          {/* SKILLS OFFERED */}
           <div className="dashboard-panel">
             <div className="panel-heading">
               <div>
@@ -249,7 +277,10 @@ function Dashboard() {
             {offeredSkills.length > 0 ? (
               <div className="dashboard-skill-list">
                 {offeredSkills.map((skill, index) => (
-                  <div className="dashboard-skill-item" key={index}>
+                  <div
+                    className="dashboard-skill-item"
+                    key={index}
+                  >
                     <span className="skill-dot purple-dot"></span>
                     <strong>{getSkillName(skill)}</strong>
                   </div>
@@ -259,7 +290,9 @@ function Dashboard() {
               <div className="dashboard-empty">
                 <BookOpen size={32} />
                 <h4>No skills added yet</h4>
-                <p>Add the skills you can teach to other members.</p>
+                <p>
+                  Add the skills you can teach to other members.
+                </p>
                 <Link to="/my-skills" className="empty-action">
                   Add your first skill
                   <Plus size={16} />
@@ -268,6 +301,7 @@ function Dashboard() {
             )}
           </div>
 
+          {/* SKILLS WANTED */}
           <div className="dashboard-panel">
             <div className="panel-heading">
               <div>
@@ -284,7 +318,10 @@ function Dashboard() {
             {wantedSkills.length > 0 ? (
               <div className="dashboard-skill-list">
                 {wantedSkills.map((skill, index) => (
-                  <div className="dashboard-skill-item" key={index}>
+                  <div
+                    className="dashboard-skill-item"
+                    key={index}
+                  >
                     <span className="skill-dot blue-dot"></span>
                     <strong>{getSkillName(skill)}</strong>
                   </div>
@@ -294,7 +331,9 @@ function Dashboard() {
               <div className="dashboard-empty">
                 <Search size={32} />
                 <h4>No learning interests yet</h4>
-                <p>Add skills you would like to learn from others.</p>
+                <p>
+                  Add skills you would like to learn from others.
+                </p>
                 <Link to="/my-skills" className="empty-action">
                   Add learning interest
                   <Plus size={16} />
@@ -304,6 +343,7 @@ function Dashboard() {
           </div>
         </section>
 
+        {/* PROFILE SECTION */}
         <section className="dashboard-profile-panel">
           <div className="profile-panel-icon">
             {displayAvatar ? (
@@ -319,13 +359,23 @@ function Dashboard() {
 
           <div className="profile-panel-info">
             <h3>Your Profile</h3>
-            <p>{profile?.email || user?.email || "Email not available"}</p>
+
             <p>
-              {profile?.bio || "Add a short introduction about yourself."}
+              {profile?.email ||
+                user?.email ||
+                "Email not available"}
+            </p>
+
+            <p>
+              {profile?.bio ||
+                "Add a short introduction about yourself."}
             </p>
           </div>
 
-          <Link to="/profile" className="profile-complete-label">
+          <Link
+            to="/profile"
+            className="profile-complete-label"
+          >
             <Sparkles size={15} />
             Member
           </Link>
